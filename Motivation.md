@@ -17,7 +17,7 @@
 ## Landlord's Game 
 **Darrow's version was a takeoff of an earlier game with a different intent.**
 - Elizabeth Magie, 1904
-- Inspired by Henry George's call for a "single tax on land system" to abolish all taxes save those on property 
+- Inspired by [Henry George's](https://vitalik.ca/general/2018/04/20/radical_markets.html) call for a "single tax on land system" to abolish all taxes save those on property 
 - Developed the game to encourage disillusion­ment with the disproportionate wealth accrued by landlords 
 
 > "Let the children once see clearly    
