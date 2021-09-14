@@ -1,12 +1,4 @@
-# Gaming Uneven Growth
-
-**Why Monopoly?**
-- delivers the promise that if uneven distri­bution of wealth was the rule, winning was conceivably within our grasp.
-- fosters the perverse idea that if uneven growth is real, there's nothing more fun than playing its game. 
-- suggests it's natural for the lucky and talented to be big winners (hero worship of billionaires), cover­ing up the fact that its the rules of the game (or in this case, the economy) that determine uneven growth. 
-- becomes a runaway hit in an age of robber barons and the political outcry for a single tax having ended. 
-
-# Monopoly (1934)
+## Monopoly (1934)
 **Nothing has taught people more about uneven growth than the board game Monopoly.**
 - 1b+ people played
 - 275m+ copies sold 
@@ -22,6 +14,11 @@ _Parker Brothers, publisher_
 It was the game's exciting promise of fame and fortune that ini­tially prompted [me] to create Monopoly.  
 _Charles Darrow, creator_
 
+**Uneven Growth as a Beacon of Hope**
+- delivers the promise that if uneven distri­bution of wealth was the rule, winning was conceivably within our grasp.
+- fosters the perverse idea that if uneven growth is real, there's nothing more fun than playing its game. 
+- suggests it's natural for the lucky and talented to be big winners (hero worship of billionaires), cover­ing up the fact that its the rules of the game (or in this case, the economy) that determine uneven growth. 
+- becomes a runaway hit in an age of robber barons and the political outcry for a single tax having ended. 
 
 ## Landlord's Game (1904)
 **Darrow's version was a takeoff of an earlier game with a different intent.**
@@ -57,7 +54,7 @@ _Haber and Stornetta, creators of blockchain. Shakespearean epigraph in "How to 
 - Parker Brothers finally sees appeal, buys Monopoly and Magie's patent, and only attributes to Darrow.  
 - Darrow becomes first millionaire game designer. Magie paid a mere $500. 
 
-# Monopoly and Uneven Growth
+## Monopoly and Uneven Growth
 
 by Robert Sumrell and Kazys Varnelis 
 
