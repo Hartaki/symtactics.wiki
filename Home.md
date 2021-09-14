@@ -2,8 +2,6 @@
 
 The Fast-Dealing Game of Inequality 
 
-
-
 ## Value Proposition
 - high quality art with a MoMA pedigree
 - Sites can be thought of as DAOs or "markets"
