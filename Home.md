@@ -1,31 +1,43 @@
 # Overview
 
-21st-century Monopoly
+The Fast-Dealing Game of Inequality 
 
-## Value
+
+
+## Value Proposition
 - high quality art with a MoMA pedigree
-- 
+- Sites can be thought of as DAOs or "markets"
 
-## Core Components
+## Game
 
-### Sites
-### Sites
+- Players
+- Space
+- Assets
+- Events
 
-
-
-## Space
-
-_Space_ is the primary construct that relates _Players_, _Assets_, and _Events_.
-
-- Currently arrayed in a hexagonal grid.
-- 
-
-| Type     | Definition | Mappings     |
-| `hex`    | a unit of space     | `area`, `site`, `player`, `distance` |
-| `area`   | a set of hexes        | `events`, `mobility`, `item`  |
-| `site`   | hex that owns resources | `mobility`, `resource`, `filled` |
+- Outcomes
 
 
+## Space 
+
+Relates _Players_, _Assets_, and _Events_. 
+
+
+| Entity      | Description | Mappings      | blockchain  |
+| ----------- | ----------- | ----------- | ----------- |
+| `hex`      | a unit of space       | `area`, `site`, `player` | - |
+| `area`   | a set of hexes        | `events`, `mobility`, `item` | Description |
+| `site`   | hex that owns resources        | Entity      | Description |
+
+|    |         |   | -|
+|    |  | `mobility`, `resource`, `filled` | DAO, market |
+
+
+**_Abstractions_** 
+
+
+
+Currently arrayed in a hexagonal grid.
 - [Redblob Hexagons](https://www.redblobgames.com/grids/hexagons/)
 - [Redblob Implementation](https://www.redblobgames.com/grids/hexagons/implementation.html)
 - [Hex Grid Geometry for Game Developers](http://www.gamelogic.co.za/downloads/HexMath2.pdf)
