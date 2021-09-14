@@ -1,12 +1,46 @@
-I wanted to try to use the Wiki stuff in GH to document some of our notes and things to follow up on so we dont lose track as we dive into this thing.
+# Overview
 
-# initial call on sept 13
+21st-century Monopoly
 
-## general
-- project has MoMA pedigree so would qualify as a 'high quality' game/NFT candidate to showcase AVA
-- FE will be a big project (hexes, rendering, game state, multiplayer, websockets, backend, infastructure, etc etc) so Momo is looking for some initial commitment from team as to whether he can spend time at work on this
-- AVA doesnt currently have a lot of people with this kind of creativity, so they are looking for projects like this
-- COO (Kevin, math sauvant) is open to this but we need commitments on timeline and grant amount
+## Value
+- high quality art with a MoMA pedigree
+- 
+
+## Core Components
+
+### Sites
+### Sites
+
+
+
+## Space
+
+_Space_ is the primary construct that relates _Players_, _Assets_, and _Events_.
+
+- Currently arrayed in a hexagonal grid.
+- 
+
+| Type     | Definition | Mappings     |
+| `hex`    | a unit of space     | `area`, `site`, `player`, `distance` |
+| `area`   | a set of hexes        | `events`, `mobility`, `item`  |
+| `site`   | hex that owns resources | `mobility`, `resource`, `filled` |
+
+
+- [Redblob Hexagons](https://www.redblobgames.com/grids/hexagons/)
+- [Redblob Implementation](https://www.redblobgames.com/grids/hexagons/implementation.html)
+- [Hex Grid Geometry for Game Developers](http://www.gamelogic.co.za/downloads/HexMath2.pdf)
+- [Observable demo](https://observablehq.com/@rudifa/hexagonal-game-board-with-hex-grid-cells)
+
+
+
+## Frontend
+- hexes 
+- rendering, 
+- game state, 
+- multiplayer, 
+- websockets, 
+
+backend, infastructure, etc etc) so Momo is looking for some initial commitment from team as to whether he can spend time at work on this
 
 ## implementation ideas
 - could use existing gaming SDKS (need a list) / potentially expand upon what already exists
