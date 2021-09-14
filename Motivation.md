@@ -1,7 +1,8 @@
-# Motivation
+## References
 
-## Monopoly (Charles Darrow/Parker Brothers, 1934)
-### Nothing has taught people more about uneven growth than the board game Monopoly.
+## Monopoly 
+**Nothing has taught people more about uneven growth than the board game Monopoly.**
+- Charles Darrow/Parker Brothers, 1934
 - 1b+ people played
 - 275m+ copies sold 
 - Published in 111+ countries and 43 languages 
@@ -13,13 +14,28 @@
 > unemployed at the time and often played this game to amuse himself and pass the time. It was the game's exciting promise of fame and fortune that ini­tially prompted Darrow to produce this game on his own. 
 
 
-## Landlord's Game (Elizabeth Magie, 1904)
-### Darrow's version was a takeoff of an earlier game with a different intent.
+## Landlord's Game 
+**Darrow's version was a takeoff of an earlier game with a different intent.**
+- Elizabeth Magie, 1904
 - Inspired by Henry George's call for a "single tax on land system" to abolish all taxes save those on property 
 - Developed the game to encourage disillusion­ment with the disproportionate wealth accrued by landlords 
-- Included a sec­ond set of rules entitled "Prosperity." 
 
-> Let the children once see clearly the gross injustice of our present land system and when they grow up, if they are allowed to develop naturally, the evil will soon be remedied.
+> "Let the children once see clearly    
+the gross injustice of our present land system.  
+and when they grow up,  
+if they are allowed to develop naturally,  
+the evil will soon be remedied."   
+—- Elizabeth Magie
+
+> "Time’s glory is to calm contending kings,  
+To unmask falsehood, and bring truth to light,  
+To stamp the seal of time in aged things,  
+To wake the morn, and sentinel the night,  
+To wrong the wronger till he render right."  
+—- Haber and Stornetta, epigraph of Shakespeare’s The Rape of Lucrece in "How to Time-Stamp a Digital Document" (1991)
+ 
+
+
 ### Prosperity Rules
 
 Under Prosperity rules, 
