@@ -6,7 +6,7 @@ The Fast-Dealing Game of Inequality
 - high quality art with a MoMA pedigree
 - sites as DAOs or "markets"
 - R&D 
-     - Avalanche <> ZK Rollups
+     - Settlement/Tokenization (Avalanche) <> Verifiable Game State (ZK Rollups, validity of verified msg tree)
      - Existing gaming SDKs/partnerships
      - AvaLabs dApp Team
 
@@ -88,7 +88,19 @@ Intervene/Develop/Drain
         - items that toggle cools effects. NFT items could toggle abilities (see invisible events, other players' hands).  
         - Dan Taeyoung/Farzin(?)
 2. Game state
-    - ZK Rollups or recommendation from crypto game shops
+    - SGX (?)
+    - how to validate terminal winning condition
+    - what if you took turns signing moves. you publish the “longest" chain at the move. 
+    - use integrity proof to prove game is in a legal state (good example of this that tyler will find: uses chessboard state)
+        - applies a series move of moves
+        - you can supply chess board and it validates the moves
+    - Players pass around state
+    - verify latest move in valid then i move.
+    - collusion - fraudulent move
+    - make move, sign it, and you make a winning move, you need to be able to publish that right away
+    - ZK Rollups (Cairo/Starknet)
+    - writing messages and passing game state around then publishing for payout settlements
+    - how to guard against censorship
     - should be able to recover game state from this layer
 3. Settlement 
     - Avalanche
