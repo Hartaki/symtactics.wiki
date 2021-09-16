@@ -21,10 +21,10 @@ _Charles Darrow, creator_
 - becomes a runaway hit in an age of robber barons and the political outcry for a single tax having ended. 
 
 ## Landlord's Game (1904)
-**Darrow's version was a takeoff of an earlier game with a different intent.**
+**game to encourage disillusion­ment with the disproportionate wealth accrued by landlords **
 - Inspired by [Henry George's](https://vitalik.ca/general/2018/04/20/radical_markets.html) call for a "single tax on land system" to abolish all taxes save those on property 
-- Developed the game to encourage disillusion­ment with the disproportionate wealth accrued by landlords 
-- a sec­ond set of rules entitled "Prosperity"
+- Darrow's version was a takeoff of an earlier game with a different intent.
+- "Prosperity" Rules
   - Rent on land would be paid not to players but to the _**public trea­sury**_, thus inhibiting the accumulation of unearned wealth. 
   - Play would continue until all players had doubled their original capi­tal. 
 
