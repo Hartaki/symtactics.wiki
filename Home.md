@@ -2,37 +2,43 @@
 
 The Fast-Dealing Game of Inequality 
 
-## Value Proposition
+## Value Props
 - high quality art with a MoMA pedigree
-- if uneven growth is the rule, winning is within our reach
 - sites as DAOs or "markets"
+- R&D 
+     - Avalanche <> ZK Rollups
+     - Existing gaming SDKs/partnerships
+     - AvaLabs dApp Team
 
 ### Game
-Users can win at two levels.
-1. ROI from game instances
-   - max gain: `price(deck)`
-   - coll win: `price(buyIn - delta)`
-   - max loss: `price(buyIn)`
-2. ROI from house
-   - invest in Symtactcs the house
+If uneven growth is the rule, winning is within our reach
 
-Uneven Growth Milestones
+**Need to figure out optimal payouts.**
+
+#### Users can win at two levels
+
+##### 1. Game Instance
+- max gain: `price(deck)`
+- coll win: `price(buyIn - delta)`
+- max loss: `price(buyIn)`
+
+##### 2. ROI from house
+- Pay into a product pool "Symtactics Lobby"
+- ROI in Uneven Growth
+   - payouts via fractional shares
+   - Milestones are the mechanism vs sites.
+   - bet against players(?)
+
+#### Uneven Growth Milestones
 - Based on chance
-- "debt" to external actor. 
-- in a secondary market, you can invest in this to bet against players
-
-- at the product level, this is the house (Symtactics the treasury)
+- "debt" to external actor 
+    - in a secondary market, you can invest in this to bet against players
+    - at the product level, this is the house (Symtactics lobby)
 - at the theme level, this is creditors (MNCs, China::Hong Kong) 
-
-Need to figure out optimal payouts.
-
-- in a secondary market, you can invest in this to bet against players
 
 Individual Win
 Collective Win
 Universal Defeat
-
-Intervene/Develop/Drain
 
 ### Players
 **Competition**
@@ -69,17 +75,25 @@ Generalizable. Currently a hex grid, but it's really about distance and sets.
 
 ### Chance
 
-Events 
-- Bad luck that results in payouts to Uneven Growth Milestones
-
+- Events - Bad luck that results in payouts to Uneven Growth Milestones
+- 
+Intervene/Develop/Drain
 
 ## Implementation
 
 1. UI
-  - multiplayer
-  - steganographic AR - items that toggle cools effects. NFT items could toggle abilities (see invisible events, other players' hands).  
-2. game state (ZK Rollup)
-3. settlement (avalanche) 
+    - multiplayer
+    - rendering engine
+    - steganographic AR 
+        - items that toggle cools effects. NFT items could toggle abilities (see invisible events, other players' hands).  
+        - Dan Taeyoung/Farzin(?)
+2. Game state
+    - ZK Rollups or recommendation from crypto game shops
+    - should be able to recover game state from this layer
+3. Settlement 
+    - Avalanche
+    - Theme Kits
+        - pays out royalties 
 
 **Hexes** 
 Currently arrayed in a hexagonal grid.
@@ -88,17 +102,10 @@ Currently arrayed in a hexagonal grid.
 - [Hex Grid Geometry for Game Developers](http://www.gamelogic.co.za/downloads/HexMath2.pdf)
 - [Observable demo](https://observablehq.com/@rudifa/hexagonal-game-board-with-hex-grid-cells)
 
-- rendering, 
-- , 
-- 
-
-backend, infastructure, etc etc) so Momo is looking for some initial commitment from team as to whether he can spend time at work on this
-
 ## implementation ideas
-- could use existing gaming SDKS (need a list) / potentially expand upon what already exists
 - NFTs as fundraisers?
 
-## presentation outline
+## presentation
 
 > what should we include
 
