@@ -3,15 +3,14 @@
 The Fast-Dealing Game of Inequality 
 
 ## Value Props
-- high quality art with a MoMA pedigree
-- sites as DAOs or "markets"
+- high quality art (MoMA)
+- DAOs for Sites, Uneven Growth Milestones 
 - R&D 
-     - Settlement/Tokenization (Avalanche) <> Verifiable Game State (ZK Rollups, validity of verified msg tree)
-     - Existing gaming SDKs/partnerships
-     - AvaLabs dApp Team
+     - Settlement/Tokenization (Avalanche)
+     - Game State (ZK Rollups, scalable + trustless + verifiable)
+     - SDK for Ava Labs 
 
 ### Game
-If uneven growth is the rule, winning is within our reach
 
 **Need to figure out optimal payouts.**
 
@@ -22,12 +21,12 @@ If uneven growth is the rule, winning is within our reach
 - coll win: `price(buyIn - delta)`
 - max loss: `price(buyIn)`
 
-##### 2. ROI from house
+##### 2. Uneven Growth Pools
 - Pay into a product pool "Symtactics Lobby"
 - ROI in Uneven Growth
    - payouts via fractional shares
-   - Milestones are the mechanism vs sites.
-   - bet against players(?)
+   - milestones are the mechanism vs sites.
+   - a bet against players
 
 #### Uneven Growth Milestones
 - Based on chance
