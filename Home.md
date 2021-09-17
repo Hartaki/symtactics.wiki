@@ -113,12 +113,10 @@ Currently arrayed in a hexagonal grid.
 - [Hex Grid Geometry for Game Developers](http://www.gamelogic.co.za/downloads/HexMath2.pdf)
 - [Observable demo](https://observablehq.com/@rudifa/hexagonal-game-board-with-hex-grid-cells)
 
-## implementation ideas
-- NFTs as fundraisers?
-
 ## presentation
 
 > what should we include
+- Game
 
 - timeline
 - budget?
@@ -140,6 +138,8 @@ Currently arrayed in a hexagonal grid.
 - figure out contract: do we need to put something in writing in terms of the IP of the game
 
 
+
+- NFTs as fundraisers?
 
 ## meetings
 
