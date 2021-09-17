@@ -9,7 +9,7 @@ The Fast-Dealing Game of Inequality
 - high quality art (MoMA)
 - R&D 
      - Settlement/Tokenization (Avalanche)
-     - Game State (Avalanche or ZK Rollups)
+     - Game State (Avalanche EVM or ZK Rollups)
      - Game Elements (DAOs)
      - SDK for Ava Labs 
 
