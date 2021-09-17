@@ -1,13 +1,16 @@
 # Overview
 
-The Fast-Dealing Game of Inequality 
+The Fast-Dealing Game of Inequality
 
 ## Value Props
+- Monopoly/Catan for Blockchain
+  - trustless board game
+  - cryptoeconomic
 - high quality art (MoMA)
-- DAOs for Sites, Uneven Growth Milestones 
 - R&D 
      - Settlement/Tokenization (Avalanche)
-     - Game State (ZK Rollups, scalable + trustless + verifiable)
+     - Game State (Avalanche or ZK Rollups)
+     - Game Elements (DAOs)
      - SDK for Ava Labs 
 
 ### Game
