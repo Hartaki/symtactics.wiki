@@ -5,7 +5,7 @@ The Fast-Dealing Game of Inequality
 ## Value Props
 - Monopoly/Catan for Blockchain
   - trustless board game
-  - cryptoeconomic
+  - cryptoeconomic game design (bonsai)
 - high quality art (MoMA)
 - R&D 
      - Settlement/Tokenization (Avalanche)
