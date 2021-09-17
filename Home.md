@@ -126,6 +126,12 @@ Currently arrayed in a hexagonal grid.
 - existing gaming SDKS that we can leverage and/or expand upon
 - demonstrate a thoughtful approach to how a game can run on a blockchain: game state (partly on-chain), settlement of money (similar to poker lobby)
 - how this ties into the current 'frontiers' in blockchain (i.e. L1 scaling: on-chain data, new chains (AVA, SOL, etc) and vertical scaling (zero-knowledge roll ups, metadata anchored into L1 state)
+- Gavin's NFT that he imports into the game
+- NFT lifecycles - exists for the instance of the game, or across game
+
+- v1 = get together and play this game
+- v2 = historic performance, future games that have value from previous games. 
+
 
 ## next steps
 - create more documentations and flesh out presentation outline: how do we pitch, what is the value prop (momo & jochen)
@@ -141,4 +147,11 @@ Currently arrayed in a hexagonal grid.
 - presentation on Oct 8 meeting
 
 
+### New IDEAs
+- War Games movie aesthetic - cool wargame animations as loading icons to deal with slow blockchains
+- seasons of symtactics: depending on performance game gets harder/more expensive, whatever
+   - treaasury
+      - seasonal weather aspect - stock market - game might be more difficult but buy-in is higher.
+      - $20 goes $10 to buy-in. $10 goes into other pool
+-  
 
