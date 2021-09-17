@@ -153,5 +153,7 @@ Currently arrayed in a hexagonal grid.
    - treaasury
       - seasonal weather aspect - stock market - game might be more difficult but buy-in is higher.
       - $20 goes $10 to buy-in. $10 goes into other pool
--  
+
+### THEMES
+- chugy - scented candles, love, pray, joe biden, "how do you open a PDF?"
 
